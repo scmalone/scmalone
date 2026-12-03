@@ -7,8 +7,7 @@ Technical program manager in games, 20 years shipping AAA PC and console titles.
 | Repo | What it is | What it shows |
 |---|---|---|
 | [llm-eval](https://github.com/scmalone/llm-eval) | A benchmark for local LLMs doing real agent work on one RTX 4090 (llama.cpp and Strata) | What KV-cache precision, speculative decoding and long context cost in quality, measured on 35 tasks from my own agent work plus recall, tool-call and accuracy suites |
-
-More projects will be added here as they go public.
+| [Reflktive](https://github.com/scmalone/reflktive) | A macOS scene editor for a USB desk LCD, with a browser preview you can try without hardware | How I carried a hardware prototype to release by verifying the browser, sender, and physical display separately |
 
 ## How the work runs
 
